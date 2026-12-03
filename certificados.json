@@ -8,7 +8,7 @@
       "success": true,
       "veredicto": "NO VIGENTE",
       "tipo": "CERTIFICADO DE CURSO DE IDIOMA ORIGINARIO",
-      "es_curso": false,
+      "es_curso": true,
       "es_vigente": false,
       "mensaje_vigencia": null,
       "firma": "kHWybRcJpMYI",
@@ -19,7 +19,26 @@
         "idioma": "QUECHUA - TOMÁS KATARI-KURUSA LLAWI",
         "oral": "Básico",
         "escrito": "",
-        "fechacertificado": "26-06-2023"
+        "fechacertificado": "18-12-2023"
+      }
+    },
+    {
+      "codigo": "9115908764553",
+      "success": true,
+      "veredicto": "VIGENTE",
+      "tipo": "CERTIFICADO DE CURSO DE IDIOMA ORIGINARIO",
+      "es_curso": false,
+      "es_vigente": true,
+      "mensaje_vigencia": null,
+      "firma": "ptzWXfqMD89E",
+      "data": {
+        "nombre": "REYNALDO JESUS FLORES JAILLITA",
+        "nrodocumento": "7403044",
+        "codigocertificado": "9115908764553",
+        "idioma": "QUECHUA - TOMÁS KATARI-KURUSA LLAWI",
+        "oral": "Básico",
+        "escrito": "",
+        "fechacertificado": "26-06-2025"
       }
     }
   ]
