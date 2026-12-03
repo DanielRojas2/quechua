@@ -4,25 +4,6 @@
   "total": 5,
   "certificados": [
     {
-      "codigo": "2695200225844",
-      "success": true,
-      "veredicto": "VALIDO",
-      "tipo": "CERTIFICADO COMO HABLANTE DEL IDIOMA ORIGINARIO",
-      "es_curso": false,
-      "es_vigente": true,
-      "mensaje_vigencia": null,
-      "firma": "Y5wpBx9x8OiA",
-      "data": {
-        "nombre": "CARLOS MAMANI TAQUICHIRI",
-        "nrodocumento": "189544",
-        "codigocertificado": "2695200225844",
-        "idioma": "QUECHUA - TOMÁS KATARI-KURUSA LLAWI",
-        "oral": "Intermedio",
-        "escrito": "",
-        "fechacertificado": "06-05-2026"
-      }
-    },
-    {
       "codigo": "2402197405111",
       "success": true,
       "veredicto": "NO VIGENTE",
@@ -39,82 +20,6 @@
         "oral": "Básico",
         "escrito": "",
         "fechacertificado": "26-06-2023"
-      }
-    },
-    {
-      "codigo": "1002003004005",
-      "success": true,
-      "veredicto": "VALIDO",
-      "tipo": "CERTIFICADO DE CURSO DE IDIOMA ORIGINARIO",
-      "es_curso": true,
-      "es_vigente": true,
-      "mensaje_vigencia": null,
-      "firma": "CURSO-AYMARA-2024",
-      "data": {
-        "nombre": "MARÍA ELENA CONDORI MAMANI",
-        "nrodocumento": "6543210",
-        "codigocertificado": "1002003004005",
-        "idioma": "AYMARA - LA PAZ",
-        "oral": "Avanzado",
-        "escrito": "Avanzado",
-        "fechacertificado": "15-11-2024"
-      }
-    },
-    {
-      "codigo": "5556667778889",
-      "success": true,
-      "veredicto": "NO VIGENTE",
-      "tipo": "CERTIFICADO COMO HABLANTE DEL IDIOMA ORIGINARIO",
-      "es_curso": false,
-      "es_vigente": false,
-      "mensaje_vigencia": "El certificado perdió vigencia el 01-01-2024. Solicite una nueva evaluación en el IPELC.",
-      "firma": "VENCIDO-2020",
-      "data": {
-        "nombre": "PEDRO MAMANI QUISPE",
-        "nrodocumento": "4321098",
-        "codigocertificado": "5556667778889",
-        "idioma": "QUECHUA - SUCRE",
-        "oral": "Básico",
-        "escrito": "",
-        "fechacertificado": "01-01-2020"
-      }
-    },
-    {
-      "codigo": "1112223334445",
-      "success": false,
-      "veredicto": "ANULADO",
-      "tipo": "CERTIFICADO COMO HABLANTE DEL IDIOMA ORIGINARIO",
-      "es_curso": false,
-      "es_vigente": false,
-      "mensaje_vigencia": "Este certificado fue anulado por el IPELC. No tiene validez oficial y no debe ser aceptado.",
-      "firma": "ANULADO",
-      "data": {
-        "nombre": "LUCÍA FERNANDA CHOQUE VARGAS",
-        "nrodocumento": "8765432",
-        "codigocertificado": "1112223334445",
-        "idioma": "GUARANÍ - CHUQUISACA",
-        "oral": "",
-        "escrito": "",
-        "fechacertificado": "10-08-2021"
-      }
-    },
-    {
-      "codigo": "7778889990001",
-      "success": true,
-      "veredicto": "VALIDO",
-      "tipo": "CERTIFICADO COMO HABLANTE DEL IDIOMA ORIGINARIO",
-      "es_curso": false,
-      "es_vigente": true,
-      "mensaje_vigencia": null,
-      "firma": "GUARANI-2025-OK",
-      "data": {
-        "nombre": "CARLOS ANDRÉS VILLARROEL ROJAS",
-        "nrodocumento": "9123456",
-        "codigocertificado": "7778889990001",
-        "idioma": "GUARANÍ - CHUQUISACA",
-        "oral": "",
-        "escrito": "Intermedio",
-        "fechacertificado": "20-03-2025"
       }
     }
   ]
