@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/verificar.py": { "maxDuration": 10 }
+  },
+  "rewrites": [{ "source": "/", "destination": "/index.html" }]
+}

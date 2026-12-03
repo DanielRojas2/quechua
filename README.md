@@ -113,3 +113,11 @@ const SECURITY = {
   ]
 }
 ```
+
+## Consulta real (web scraping)
+
+Ejecute `python servidor.py` y abra http://localhost:8000/index.html. El buscador consulta primero el verificador oficial (verifica.ipelc.gob.bo) a traves de `/api/verificar?codigo=...` y, si no hay servidor o no hay resultado, usa los datos de prueba de `certificados.json`. Cada resultado indica su fuente (Oficial / Datos de prueba). Con doble clic en index.html (file://) solo funcionan los datos de prueba.
+
+## Despliegue en Vercel
+
+Subir la carpeta a Vercel (`vercel` o importar el repo). `api/verificar.py` es la funcion serverless (usa `api/_scraper.py`); `servidor.py` solo es para uso local. Limite por IP: 10 consultas/minuto (editar `LIMITE` y `VENTANA` en `api/_scraper.py`); el contador vive en memoria de cada instancia, por lo que es un limite de mejor esfuerzo.

@@ -23,6 +23,25 @@
       }
     },
     {
+      "codigo": "2402197405111",
+      "success": true,
+      "veredicto": "NO VIGENTE",
+      "tipo": "CERTIFICADO DE CURSO DE IDIOMA ORIGINARIO",
+      "es_curso": false,
+      "es_vigente": false,
+      "mensaje_vigencia": null,
+      "firma": "kHWybRcJpMYI",
+      "data": {
+        "nombre": "DANIEL MARCELO ROJAS ALVARO",
+        "nrodocumento": "7342856",
+        "codigocertificado": "2402197405111",
+        "idioma": "AYMARA - ARU KAMANI JACH'A UTA",
+        "oral": "Básico",
+        "escrito": "",
+        "fechacertificado": "26-06-2023"
+      }
+    },
+    {
       "codigo": "1002003004005",
       "success": true,
       "veredicto": "VALIDO",
