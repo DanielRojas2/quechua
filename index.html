@@ -967,22 +967,33 @@
                ============================================================ */
             function configurarCanal() {
                 const host = window.location.hostname;
-                const oficiales = ['verifica-ipelc.site'];
+                const oficiales = [
+                    'verifica-ipelc.site',
+                    'www.verifica-ipelc.site',
+                    'verifica-ipelc-test.site',
+                    'www.verifica-ipelc-test.site'
+                ];
                 const locales = ['', 'localhost', '127.0.0.1'];
                 const esOficial = oficiales.includes(host);
                 const esLocal = locales.includes(host) || host.endsWith('.test');
 
-                $('estadoCanal').textContent = esOficial
-                    ? 'Conexión Oficial Verificada'
-                    : (esLocal ? 'Conexión Oficial Verificada' : 'Advertencia de Entorno');
+                const estadoCanal = $('estadoCanal');
+                if (estadoCanal) {
+                    estadoCanal.textContent = (esOficial || esLocal)
+                        ? 'Conexión Oficial Verificada'
+                        : 'Advertencia de Entorno';
+                }
 
-                if (esLocal && !esOficial) {
-                    $('demoNotice').hidden = false;
+                const demoNotice = $('demoNotice');
+                if (demoNotice && esLocal && !esOficial) {
+                    demoNotice.hidden = false;
                 }
 
                 if (!esOficial && !esLocal) {
-                    $('hostName').textContent = host || 'origen desconocido';
-                    $('channelWarning').hidden = false;
+                    const hostName = $('hostName');
+                    const channelWarning = $('channelWarning');
+                    if (hostName) hostName.textContent = host || 'origen desconocido';
+                    if (channelWarning) channelWarning.hidden = false;
                 }
             }
 
