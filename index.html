@@ -1073,7 +1073,8 @@
 
             async function cargarCertificados() {
                 try {
-                    const respuesta = await fetch('certificados.json', { cache: 'no-store' });
+                    const urlDatos = window.location.protocol === 'file:' ? 'certificados.json' : '/certificados.json';
+                    const respuesta = await fetch(urlDatos, { cache: 'no-store' });
                     if (!respuesta.ok) throw new Error('HTTP ' + respuesta.status);
                     const json = await respuesta.json();
                     return extraerCertificados(json);
@@ -1280,15 +1281,26 @@
                 $('errorBox').hidden = true;
             }
 
+            function obtenerCodigoDeURL() {
+                const params = new URLSearchParams(window.location.search);
+                const desdeQuery = params.get('codigo') || params.get('token');
+                if (desdeQuery) return desdeQuery.trim();
+
+                if (window.location.protocol !== 'file:') {
+                    const segmento = window.location.pathname.replace(/^\/+|\/+$/g, '');
+                    if (/^[\d\-]+$/.test(segmento)) {
+                        return decodeURIComponent(segmento);
+                    }
+                }
+                return '';
+            }
+
             function actualizarURL(codigo) {
                 try {
-                    const url = new URL(window.location.href);
-                    if (codigo) {
-                        url.searchParams.set('codigo', codigo);
-                    } else {
-                        url.searchParams.delete('codigo');
-                    }
-                    window.history.replaceState(null, '', url);
+                    if (window.location.protocol === 'file:') return;
+                    const limpio = String(codigo || '').replace(/\s+/g, '');
+                    const nuevaRuta = limpio ? '/' + encodeURIComponent(limpio) : '/';
+                    window.history.replaceState(null, '', nuevaRuta);
                 } catch (_) { /* file:// sin soporte */ }
             }
 
@@ -1346,10 +1358,11 @@
                 }
 
                 const d = certificado.data || {};
-                $('codigo').value = d.codigocertificado || certificado.codigo || codigo;
+                const codigoFinal = d.codigocertificado || certificado.codigo || codigo;
+                $('codigo').value = codigoFinal;
                 $('resultado').innerHTML = renderResultado(certificado);
                 incrementarContador();
-                actualizarURL(codigo);
+                actualizarURL(codigoFinal);
 
                 window.requestAnimationFrame(() => {
                     $('resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1603,8 +1616,7 @@
                 CERTIFICADOS = await cargarCertificados();
                 window.__IPELC_DEMO__ = { listo: true, certificados: CERTIFICADOS.length };
 
-                const params = new URLSearchParams(window.location.search);
-                const codigoURL = params.get('codigo') || params.get('token');
+                const codigoURL = obtenerCodigoDeURL();
                 if (codigoURL) {
                     $('codigo').value = codigoURL;
                     buscar(codigoURL);

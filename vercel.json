@@ -2,5 +2,8 @@
   "functions": {
     "api/verificar.py": { "maxDuration": 10 }
   },
-  "rewrites": [{ "source": "/", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/:codigo([0-9-]+)", "destination": "/index.html" }
+  ]
 }

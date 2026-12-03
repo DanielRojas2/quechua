@@ -4,6 +4,7 @@ Uso:  python servidor.py [puerto]     (por defecto 8000)
 """
 import json
 import os
+import re
 import sys
 import urllib.parse
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -30,6 +31,8 @@ class Handler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(body)
             return
+        if re.fullmatch(r"/[0-9-]+/?", url.path):
+            self.path = "/index.html"
         return super().do_GET()
 
 
