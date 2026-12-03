@@ -659,7 +659,7 @@
                 <div class="flex flex-col">
                     <span
                         class="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-500 via-yellow-500 to-emerald-500 font-mono tracking-tighter">
-                        <span id="contador">0</span>
+                        <span id="contador">417.451</span>
                     </span>
                     <span class="text-xs text-slate-400 uppercase tracking-widest font-semibold">Verificaciones
                         Realizadas</span>
@@ -885,7 +885,7 @@
             };
 
             const CONFIG = {
-                contadorBase: 417320,
+                contadorBase: 417451,
                 delayBusqueda: 450,
                 storageKey: 'ipelc_demo_contador',
                 reportesKey: 'ipelc_demo_reportes'
@@ -1587,7 +1587,7 @@
                 conectarEventos();
 
                 contadorActual = leerContador();
-                animarContador(0, contadorActual, 2000);
+                animarContador(contadorActual, contadorActual, 1);
 
                 CERTIFICADOS = await cargarCertificados();
                 window.__IPELC_DEMO__ = { listo: true, certificados: CERTIFICADOS.length };
