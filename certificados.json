@@ -27,7 +27,7 @@
       "success": true,
       "veredicto": "VIGENTE",
       "tipo": "CERTIFICADO DE CURSO DE IDIOMA ORIGINARIO",
-      "es_curso": false,
+      "es_curso": true,
       "es_vigente": true,
       "mensaje_vigencia": null,
       "firma": "ptzWXfqMD89E",
