@@ -6,20 +6,20 @@
     {
       "codigo": "2402197405111",
       "success": true,
-      "veredicto": "NO VIGENTE",
+      "veredicto": "VIGENTE",
       "tipo": "CERTIFICADO DE CURSO DE IDIOMA ORIGINARIO",
       "es_curso": true,
-      "es_vigente": false,
+      "es_vigente": true,
       "mensaje_vigencia": null,
       "firma": "kHWybRcJpMYI",
       "data": {
         "nombre": "DANIEL MARCELO ROJAS ALVARO",
         "nrodocumento": "7342856",
         "codigocertificado": "2402197405111",
-        "idioma": "QUECHUA - TOMÁS KATARI-KURUSA LLAWI",
+        "idioma": "AYMARA - ARU KAMANI JACH'A UTA",
         "oral": "Básico",
-        "escrito": "",
-        "fechacertificado": "18-12-2023"
+        "escrito": "Básico",
+        "fechacertificado": "20-10-2026"
       }
     },
     {
@@ -35,9 +35,9 @@
         "nombre": "REYNALDO JESUS FLORES JAILLITA",
         "nrodocumento": "7403044",
         "codigocertificado": "9115908764553",
-        "idioma": "QUECHUA - TOMÁS KATARI-KURUSA LLAWI",
+        "idioma": "AYMARA - ARU KAMANI JACH'A UTA",
         "oral": "Básico",
-        "escrito": "",
+        "escrito": "Básico",
         "fechacertificado": "26-06-2025"
       }
     }
